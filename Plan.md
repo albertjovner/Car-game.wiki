@@ -1,1 +1,0 @@
-The Plan for   cars deluxe was to make a game where your pitted against one another to see who can get a good score while racing is well as an initiative experience where the cars you need to dodge every time change each time they reach the bottom and are rest.  
